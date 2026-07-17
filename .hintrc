@@ -1,0 +1,25 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "text-align: -webkit-match-parent"
+        ]
+      }
+    ]
+  },
+  "browserslist": [
+    "defaults",
+    "not ie 11",
+    "not and_chr <= 146",
+    "not chrome <= 146",
+    "not edge <= 146",
+    "not firefox <= 149",
+    "not safari <= 26.4",
+    "not samsung <= 29"
+  ]
+}

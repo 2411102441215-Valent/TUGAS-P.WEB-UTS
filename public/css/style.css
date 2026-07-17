@@ -1,0 +1,166 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #cfd8e3;
+}
+
+/* Header */
+header {
+    background-color: white;
+    text-align: center;
+    padding: 50px 20px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Main */
+main {
+    padding: 20px;
+}
+
+/* Section */
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+/* Card */
+.card {
+    background-color: #e9eef5;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Form */
+.form-container {
+    margin-bottom: 20px;
+
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table,
+th,
+td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+}
+
+/* Button */
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+    background-color: #1e3a5f;
+    color: white;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* CRUD Button */
+td button:first-child {
+    background-color: #f0ad4e;
+}
+
+td button:last-child {
+    background-color: #d9534f;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .form-container {
+        flex-direction: column;
+    }
+
+}
